@@ -1,0 +1,6 @@
+
+{
+  "name": "Gemini Session Chat",
+  "description": "A production-ready AI chatbot with persistent sessions, history, and automatic title generation using Gemini 3.",
+  "requestFramePermissions": []
+}
